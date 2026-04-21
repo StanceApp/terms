@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Stance Pro Launch Giveaway</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        strong {
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 30px;
+            color: #555;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+        
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        
+        em {
+            font-style: italic;
+            color: #666;
+        }
+        
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        .last-updated {
+            color: #999;
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Official Terms & Conditions</h1>
+        <p><strong>Stance Pro Launch Giveaway</strong></p>
+        
+        <h3><strong>1. The Promoter</strong></h3>
+        <p>The promoter of this competition is Stance ("we," "us," or "our").</p>
+        
+        <h3><strong>2. Eligibility</strong></h3>
+        <ul>
+            <li>This competition is open worldwide to anyone aged 18 years or over.</li>
+            <li>Employees of Stance, their close relatives, and anyone otherwise connected with the organization or judging of the competition are not eligible to enter.</li>
+            <li>There is no entry fee required to participate.</li>
+        </ul>
+        
+        <h3><strong>3. Competition Period</strong></h3>
+        <ul>
+            <li>The competition opens immediately upon the publication of the official giveaway post on Instagram.</li>
+            <li>Entries will be accepted until <strong>04:00 PM GMT on Friday, 1st May</strong>. Entries received after this cutoff will not be counted.</li>
+            <li>Winners will be announced on <strong>Friday, 1st May at 6:00 PM GMT</strong>.</li>
+        </ul>
+        
+        <h3><strong>4. How to Enter</strong></h3>
+        <p>To be entered into the prize draw, entrants must complete all of the following steps on Instagram:</p>
+        <ol start="1">
+            <li><strong>Follow</strong> the official Stance Instagram account (<code>@[Your Instagram Handle]</code>).</li>
+            <li><strong>Like</strong> the official competition post.</li>
+            <li><strong>Tag</strong> two (2) real Instagram accounts in the comments of the post (bot or spam accounts will invalidate the entry).</li>
+            <li><strong>Share</strong> the competition post to your Instagram Story and prominently tag our official account so the entry can be verified.</li>
+        </ol>
+        
+        <h3><strong>5. Bonus Entry</strong></h3>
+        <p>Entrants may earn one (1) additional bonus entry by pre-ordering the Stance app on the Apple App Store. To claim the bonus entry, the entrant must send a Direct Message (DM) to our official Instagram account containing a clear screenshot proving the pre-order.</p>
+        
+        <h3><strong>6. The Prizes</strong></h3>
+        <p>Three (3) winners will be selected to receive a premium subscription to Stance Pro, which unlocks full access to the <em>myStance</em> profile and collection cards.</p>
+        <ul>
+            <li><strong>1st Prize:</strong> 12-Month Stance Pro Subscription</li>
+            <li><strong>2nd Prize:</strong> 6-Month Stance Pro Subscription</li>
+            <li><strong>3rd Prize:</strong> 3-Month Stance Pro Subscription</li>
+            <li><em>Prizes are as stated. No cash or other alternatives will be offered. Prizes are non-transferable.</em></li>
+        </ul>
+        
+        <h3><strong>7. Winner Selection and Notification</strong></h3>
+        <ul>
+            <li>Winners will be chosen at random from all valid entries (including bonus entries) verified by the Promoter.</li>
+            <li>The winners will be announced via Instagram Stories on <strong>Friday, 1st May at 6:00 PM GMT</strong> and notified by direct message within 24 hours of the announcement.</li>
+            <li>If a winner cannot be contacted or does not claim the prize within 72 hours of notification, we reserve the right to withdraw the prize from the winner and pick a replacement winner.</li>
+            <li>The Promoter will provide the winner with a promotional code or direct access link to redeem their Stance Pro subscription upon the app's official launch.</li>
+        </ul>
+        
+        <h3><strong>8. General Conditions</strong></h3>
+        <ul>
+            <li>The Promoter reserves the right to cancel or amend the competition and these terms and conditions without notice in the event of a catastrophe, war, civil or military disturbance, act of God, or any actual or anticipated breach of any applicable law or regulation or any other event outside of the Promoter's control.</li>
+            <li>The Promoter's decision in respect of all matters to do with the competition will be final and no correspondence will be entered into.</li>
+            <li>By entering this competition, an entrant is indicating their agreement to be bound by these terms and conditions.</li>
+        </ul>
+        
+        <h3><strong>9. Platform Disclaimers</strong></h3>
+        <ul>
+            <li><strong>Instagram (Meta):</strong> This promotion is in no way sponsored, endorsed, administered by, or associated with Instagram or Meta. You are providing your information to Stance and not to any other party.</li>
+            <li><strong>Apple Inc.:</strong> This promotion is in no way sponsored, endorsed, administered by, or associated with Apple Inc.</li>
+        </ul>
+        
+        <footer>
+            <p class="last-updated">Last updated: April 21, 2026</p>
+            <p>&copy; 2026 Stance. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
